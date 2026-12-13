@@ -100,7 +100,7 @@ flowchart TB
 | Currency | ARITHMOS (`ARITHM`), 18 decimals |
 | RPC | `https://rpc.arithmos.fun` |
 | Explorer | `https://explorer.arithmos.fun` |
-| Consensus | Besu QBFT, ~2 second blocks |
+| Consensus | Besu QBFT |
 
 ```mermaid
 flowchart LR
