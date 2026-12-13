@@ -16,7 +16,6 @@ AI-powered development tools, mathematical computation for DeFi, and post-quantu
   <a href="https://validators.arithmos.fun"><img src="https://img.shields.io/badge/Consensus-QBFT-0b1220?style=flat-square" alt="QBFT consensus" /></a>
   <a href="https://ai.arithmos.fun"><img src="https://img.shields.io/badge/AI-Aristotle--powered-0b1220?style=flat-square" alt="Aristotle-powered AI" /></a>
   <a href="https://developers.arithmos.fun"><img src="https://img.shields.io/badge/Bridge-Multi--chain-0b1220?style=flat-square" alt="Multi-chain bridge" /></a>
-  <a href="https://github.com/ethereum-lists/chains/pull/9247"><img src="https://img.shields.io/badge/Chainlist-pending-d29922?style=flat-square" alt="Chainlist pending" /></a>
   <a href="https://x.com/arithmosfun"><img src="https://img.shields.io/badge/X-@arithmosfun-000000?style=flat-square&logo=x&logoColor=white" alt="X @arithmosfun" /></a>
 </p>
 
@@ -102,7 +101,6 @@ flowchart TB
 | RPC | `https://rpc.arithmos.fun` |
 | Explorer | `https://explorer.arithmos.fun` |
 | Consensus | Besu QBFT, ~2 second blocks |
-| Chainlist | [Listing pending (ethereum-lists/chains #9247)](https://github.com/ethereum-lists/chains/pull/9247) |
 
 ```mermaid
 flowchart LR
