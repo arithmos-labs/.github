@@ -1,0 +1,205 @@
+<div align="center">
+
+<img src="https://explorer.arithmos.fun/arithmos-logo.png" alt="Arithmos" width="96" />
+
+# Arithmos
+
+**The post-quantum EVM Layer 1.**
+AI-powered development tools, mathematical computation for DeFi, and post-quantum asset security.
+
+<p>
+  <a href="https://arithmos.fun"><img src="https://img.shields.io/badge/Layer_1-EVM-0b1220?style=flat-square" alt="EVM Layer 1" /></a>
+  <a href="https://docs.arithmos.fun"><img src="https://img.shields.io/badge/Security-Post--Quantum-0b1220?style=flat-square" alt="Post-Quantum" /></a>
+  <a href="https://rpc.arithmos.fun"><img src="https://img.shields.io/badge/Mainnet-Live-2ea44f?style=flat-square" alt="Mainnet live" /></a>
+  <a href="https://explorer.arithmos.fun"><img src="https://img.shields.io/badge/Chain_ID-7777002-0b1220?style=flat-square" alt="Chain ID 7777002" /></a>
+  <a href="https://explorer.arithmos.fun"><img src="https://img.shields.io/badge/Token-ARITHM-0b1220?style=flat-square" alt="ARITHM" /></a>
+  <a href="https://validators.arithmos.fun"><img src="https://img.shields.io/badge/Consensus-QBFT-0b1220?style=flat-square" alt="QBFT consensus" /></a>
+  <a href="https://ai.arithmos.fun"><img src="https://img.shields.io/badge/AI-Aristotle--powered-0b1220?style=flat-square" alt="Aristotle-powered AI" /></a>
+  <a href="https://developers.arithmos.fun"><img src="https://img.shields.io/badge/Bridge-Multi--chain-0b1220?style=flat-square" alt="Multi-chain bridge" /></a>
+  <a href="https://github.com/ethereum-lists/chains/pull/9247"><img src="https://img.shields.io/badge/Chainlist-pending-d29922?style=flat-square" alt="Chainlist pending" /></a>
+  <a href="https://x.com/arithmosfun"><img src="https://img.shields.io/badge/X-@arithmosfun-000000?style=flat-square&logo=x&logoColor=white" alt="X @arithmosfun" /></a>
+</p>
+
+**[Launch app](https://app.arithmos.fun)** · [Website](https://arithmos.fun) · [AI](https://ai.arithmos.fun) · [Markets](https://markets.arithmos.fun) · [Docs](https://docs.arithmos.fun) · [Developers](https://developers.arithmos.fun) · [Explorer](https://explorer.arithmos.fun) · [Validators](https://validators.arithmos.fun) · [X](https://x.com/arithmosfun)
+
+</div>
+
+---
+
+<!-- VIDEO: in the GitHub web editor, drag "Arithmos launch video.mp4" onto the empty line below. -->
+
+
+## Ecosystem at a glance
+
+```mermaid
+flowchart TB
+    subgraph Users["Users and builders"]
+        W["Wallets<br/>(MetaMask, Rabby, ...)"]
+        D["Developers"]
+    end
+
+    subgraph Apps["Arithmos products"]
+        APP["app.arithmos.fun<br/>Arithmos app"]
+        WEB["arithmos.fun<br/>Website and manifesto"]
+        AI["ai.arithmos.fun<br/>Arithmos AI"]
+        MK["markets.arithmos.fun<br/>ArithmLedger / Markets"]
+        DOCS["docs + developers<br/>Documentation"]
+    end
+
+    subgraph Net["Arithmos Network (Chain ID 7777002)"]
+        RPC["rpc.arithmos.fun<br/>Public JSON-RPC gateway"]
+        VAL["QBFT validators"]
+        EXP["explorer.arithmos.fun"]
+        VW["validators.arithmos.fun"]
+    end
+
+    subgraph Src["Source chains"]
+        RH["Robinhood Chain<br/>(first live source)"]
+        OC["Your chain<br/>(build via developers)"]
+    end
+
+    W --> RPC
+    D --> DOCS
+    D --> RPC
+    WEB --> APP
+    APP --> AI
+    APP --> MK
+    MK --> RPC
+    MK <-->|"Shield / Unshield<br/>2-of-3 attestors"| RH
+    D -.->|"source-chain kit"| OC
+    OC -.->|"Shield / Unshield"| MK
+    RPC --> VAL
+    EXP --> RPC
+    VW --> RPC
+```
+
+## Products
+
+| Product | What it does | Status | Link |
+| --- | --- | --- | --- |
+| **Arithmos App** | One app for Arithmos AI, EVM and DeFi workspaces, and post-quantum withdrawal authorization | Live | [app.arithmos.fun](https://app.arithmos.fun) |
+| **Arithmos Network** | Post-quantum EVM Layer 1 with a public, credential-free RPC | Live | [rpc.arithmos.fun](https://rpc.arithmos.fun) |
+| **Arithmos AI** | Aristotle-powered reasoning for proofs, math and code | Live | [ai.arithmos.fun](https://ai.arithmos.fun) |
+| **ArithmLedger** | Bring assets from any source chain to Arithmos (Shield / Unshield). Robinhood Chain is live first; developers can connect their own chains | Live | [markets.arithmos.fun](https://markets.arithmos.fun) |
+| **Mathematical Computation** | Verifiable math tooling for DeFi | Live | [arithmos.fun](https://arithmos.fun) |
+| **Post-Quantum Security** | Scoped post-quantum protection for user actions and assets | Live | [docs.arithmos.fun](https://docs.arithmos.fun) |
+| **Explorer** | Blocks, transactions, addresses and market tokens | Live | [explorer.arithmos.fun](https://explorer.arithmos.fun) |
+| **Validator Workspace** | Read-only status for validator operators | Live | [validators.arithmos.fun](https://validators.arithmos.fun) |
+| ArithmYield | | Coming soon | |
+| ArithmLiquidity | | Coming soon | |
+| ArithmTrade | | Coming soon | |
+| ArithmStrategies | | Coming soon | |
+
+---
+
+## Arithmos Network
+
+| | |
+| --- | --- |
+| Network name | Arithmos |
+| Chain ID | `7777002` (`0x76aaea`) |
+| Currency | ARITHMOS (`ARITHM`), 18 decimals |
+| RPC | `https://rpc.arithmos.fun` |
+| Explorer | `https://explorer.arithmos.fun` |
+| Consensus | Besu QBFT, ~2 second blocks |
+| Chainlist | [Listing pending (ethereum-lists/chains #9247)](https://github.com/ethereum-lists/chains/pull/9247) |
+
+```mermaid
+flowchart LR
+    U["Wallet / dApp"] -->|"HTTPS JSON-RPC"| GW["RPC gateway<br/>rpc.arithmos.fun"]
+    GW -->|"method allowlist<br/>rate limits<br/>log range caps"| V1["Validator 1<br/>(Besu QBFT)"]
+    V1 <-->|"P2P"| V2["Validator 2<br/>(Besu QBFT)"]
+    EX["Explorer<br/>explorer.arithmos.fun"] --> GW
+    VW["Validator Workspace<br/>validators.arithmos.fun"] --> GW
+```
+
+The public gateway only forwards read methods plus signed raw transactions. Admin and validator-management methods are blocked, and private keys never touch the RPC.
+
+**Add to a wallet:** use the values above, or run:
+
+```js
+await window.ethereum.request({
+  method: "wallet_addEthereumChain",
+  params: [{
+    chainId: "0x76aaea",
+    chainName: "Arithmos",
+    nativeCurrency: { name: "ARITHMOS", symbol: "ARITHM", decimals: 18 },
+    rpcUrls: ["https://rpc.arithmos.fun"],
+    blockExplorerUrls: ["https://explorer.arithmos.fun"],
+  }],
+});
+```
+
+---
+
+## Arithmos AI
+
+**Arithmos AI. Aristotle-powered reasoning.** One form: write a prompt, upload a file, or pick a file from GitHub. The AI works out the task type and routes it.
+
+```mermaid
+flowchart TD
+    IN["Prompt, file upload,<br/>or GitHub file"] --> CL{"Task type and<br/>supported source?"}
+    CL -->|"Supported (incl. Solidity first)"| AR["Aristotle"]
+    CL -->|"Not supported by Aristotle"| AG["Arithmos Agent"]
+    AR --> RES["Result"]
+    AG --> RES
+    AG -.->|"Proposed fix"| DIFF["Full diff + file list"]
+    DIFF -->|"Explicit approval"| PR["New branch, one commit,<br/>Draft PR"]
+```
+
+- Sign in with GitHub (OAuth + PKCE). Repository access is granted separately through the GitHub App.
+- Code changes are never written to the default branch: you see the full diff first, then approve, and a Draft PR is opened. Workflows are never modified and nothing is auto-merged.
+- Arithmos is independent and is not an official product of Harmonic or Aristotle.
+
+---
+
+## ArithmLedger / Markets
+
+ArithmLedger is a chain-agnostic bridge layer: assets on a **source chain** are locked in a source vault and mirrored 1:1 as 18-decimal tokens on Arithmos, then returned the same way. Each market is identified by its exact source token contract.
+
+**Robinhood Chain is the first live source chain.** Any team can bring its own chain: [developers.arithmos.fun](https://developers.arithmos.fun) covers source-chain setup, Shield, Unshield, the contracts, attestors, and deployment.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant U as User (EOA)
+    participant RV as Source vault<br/>(source chain)
+    participant AT as Attestors (2-of-3)
+    participant RL as Relayer
+    participant GW as MarketBridgeGateway<br/>(Arithmos)
+    participant UV as UserVault<br/>(Arithmos)
+
+    U->>RV: Shield (deposit market token)
+    AT->>RV: Verify final deposit event
+    AT-->>RL: Signed attestations
+    RL->>GW: Submit proof (relayer pays Arithmos gas)
+    GW->>UV: Mint mirror token (net of 1% fee)
+    U->>GW: Unshield (return request)
+    AT->>GW: Verify final return event
+    RL->>RV: Release source token to user
+    Note over RV,UV: Live today with Robinhood Chain as the source chain
+```
+
+- **Build your own bridge:** deploy a source vault on your chain, run independent attestors, and register markets. Start at [developers.arithmos.fun](https://developers.arithmos.fun).
+- **Live on Robinhood Chain:** PonsFamily tokens and an allowlist of Robinhood tokenized stocks, plus WETH and USDG (tokens with fewer than 18 decimals use a 1:1 decimal wrapper).
+- 1% source-side bridge fee: 0.20% creator, 0.50% eligible backers, 0.30% Foundation. UserVault-to-UserVault transfers on Arithmos have no bridge fee.
+- **Add Backing** creates a backing position with a minimum seven-day lock.
+
+---
+
+## Links
+
+| | |
+| --- | --- |
+| Launch app | https://app.arithmos.fun |
+| Website | https://arithmos.fun |
+| Arithmos AI | https://ai.arithmos.fun |
+| Markets / ArithmLedger | https://markets.arithmos.fun |
+| Documentation | https://docs.arithmos.fun |
+| Developers | https://developers.arithmos.fun |
+| Explorer | https://explorer.arithmos.fun |
+| Validator Workspace | https://validators.arithmos.fun |
+| RPC | https://rpc.arithmos.fun |
+| X | https://x.com/arithmosfun |
+
+<sub>Arithmos is independent. It is not affiliated with, endorsed by, or operated by Harmonic, Aristotle or Robinhood.</sub>
