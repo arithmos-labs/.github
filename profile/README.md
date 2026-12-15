@@ -27,7 +27,7 @@ AI-powered development tools, mathematical computation for DeFi, and post-quantu
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/arithmos-labs/.github/main/profile/arithmos-teaser.gif" alt="Arithmos: App, AI, Network, ArithmLedger, post-quantum security, Explorer, Validators and Developers" width="100%" />
+  <img src="https://raw.githubusercontent.com/arithmos-labs/.github/bb88b2b57ce794c469b88ce8d06a706666f36672/profile/arithmos-teaser.gif" alt="Arithmos: App, AI, Network, ArithmLedger, post-quantum security, Explorer, Validators and Developers" width="100%" />
 </div>
 
 ## Ecosystem at a glance
