@@ -5,6 +5,7 @@
 # Arithmos
 
 **The post-quantum EVM Layer 1.**
+Building toward PQAI-safe consensus and execution layers.
 AI-powered development tools, mathematical computation for DeFi, and post-quantum asset security.
 
 <p>
@@ -78,13 +79,13 @@ flowchart TB
 | Product | What it does | Status | Link |
 | --- | --- | --- | --- |
 | **Arithmos App** | One app for Arithmos AI, EVM and DeFi workspaces, and post-quantum withdrawal authorization | Live | [app.arithmos.fun](https://app.arithmos.fun) |
-| **Arithmos Network** | Post-quantum EVM Layer 1 with a public, credential-free RPC | Live | [rpc.arithmos.fun](https://rpc.arithmos.fun) |
+| **Arithmos Network** | Post-quantum EVM Layer 1 with a public, credential-free RPC, building toward PQAI-safe consensus and execution layers | Live | [rpc.arithmos.fun](https://rpc.arithmos.fun) |
 | **Arithmos AI** | Aristotle-powered reasoning for proofs, math and code | Live | [ai.arithmos.fun](https://ai.arithmos.fun) |
 | **ArithmLedger** | Bring assets from any source chain to Arithmos (Shield / Unshield). Robinhood Chain is live first; developers can connect their own chains | Live | [markets.arithmos.fun](https://markets.arithmos.fun) |
 | **Mathematical Computation** | Verifiable math tooling for DeFi | Live | [arithmos.fun](https://arithmos.fun) |
 | **Post-Quantum Security** | Scoped post-quantum protection for user actions and assets | Live | [docs.arithmos.fun](https://docs.arithmos.fun) |
 | **Explorer** | Blocks, transactions, addresses and market tokens | Live | [explorer.arithmos.fun](https://explorer.arithmos.fun) |
-| **Validator Workspace** | Read-only status for validator operators | Live | [validators.arithmos.fun](https://validators.arithmos.fun) |
+| **Validator Workspace** | Validator registration, network status, rewards and the operator guide | Live | [validators.arithmos.fun](https://validators.arithmos.fun) |
 | ArithmYield | | Coming soon | |
 | ArithmLiquidity | | Coming soon | |
 | ArithmTrade | | Coming soon | |
@@ -102,12 +103,13 @@ flowchart TB
 | RPC | `https://rpc.arithmos.fun` |
 | Explorer | `https://explorer.arithmos.fun` |
 | Consensus | Besu QBFT |
+| Post-quantum roadmap | Post-quantum validator signing will follow the post-quantum work for QBFT in Hyperledger Besu |
 
 ```mermaid
 flowchart LR
     U["Wallet / dApp"] -->|"HTTPS JSON-RPC"| GW["RPC gateway<br/>rpc.arithmos.fun"]
-    GW -->|"method allowlist<br/>rate limits<br/>log range caps"| V1["Validator 1<br/>(Besu QBFT)"]
-    V1 <-->|"P2P"| V2["Validator 2<br/>(Besu QBFT)"]
+    GW -->|"method allowlist<br/>rate limits<br/>log range caps"| VS["4 QBFT validators<br/>(Hyperledger Besu)<br/>quorum 3 of 4"]
+    VS <-->|"P2P"| FN["Full nodes"]
     EX["Explorer<br/>explorer.arithmos.fun"] --> GW
     VW["Validator Workspace<br/>validators.arithmos.fun"] --> GW
 ```
