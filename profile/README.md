@@ -20,7 +20,7 @@ AI-powered development tools, mathematical computation for DeFi, and post-quantu
   <a href="https://x.com/arithmosfun"><img src="https://img.shields.io/badge/X-@arithmosfun-000000?style=flat-square&logo=x&logoColor=white" alt="X @arithmosfun" /></a>
 </p>
 
-**[Launch app](https://app.arithmos.fun)** · [Website](https://arithmos.fun) · [AI](https://ai.arithmos.fun) · [Markets](https://markets.arithmos.fun) · [Docs](https://docs.arithmos.fun) · [Developers](https://developers.arithmos.fun) · [Explorer](https://explorer.arithmos.fun) · [Validators](https://validators.arithmos.fun) · [X](https://x.com/arithmosfun)
+**[Launch app](https://app.arithmos.fun)** · [Website](https://arithmos.fun) · [AI](https://ai.arithmos.fun) · [Markets](https://markets.arithmos.fun) · [Docs](https://docs.arithmos.fun) · [Developers](https://developers.arithmos.fun) · [Explorer](https://explorer.arithmos.fun) · [Validators](https://validators.arithmos.fun) · [Changelog](https://github.com/arithmos-labs/changelog) · [X](https://x.com/arithmosfun)
 
 </div>
 
@@ -201,6 +201,7 @@ sequenceDiagram
 | Explorer | https://explorer.arithmos.fun |
 | Validator Workspace | https://validators.arithmos.fun |
 | RPC | https://rpc.arithmos.fun |
+| Changelog | https://github.com/arithmos-labs/changelog ([Atom feed](https://github.com/arithmos-labs/changelog/releases.atom)) |
 | X | https://x.com/arithmosfun |
 
 <sub>Arithmos is independent. It is not affiliated with, endorsed by, or operated by Harmonic, Aristotle or Robinhood.</sub>
