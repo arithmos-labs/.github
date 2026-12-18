@@ -158,7 +158,12 @@ flowchart TD
 
 ArithmLedger is a chain-agnostic bridge layer: assets on a **source chain** are locked in a source vault and mirrored 1:1 as 18-decimal tokens on Arithmos, then returned the same way. Each market is identified by its exact source token contract.
 
-**Robinhood Chain is the first live source chain.** Any team can bring its own chain: [developers.arithmos.fun](https://developers.arithmos.fun) covers source-chain setup, Shield, Unshield, the contracts, attestors, and deployment.
+**Robinhood Chain (4663) is the first live source chain.** Any team can bring its own chain: [developers.arithmos.fun](https://developers.arithmos.fun) covers source-chain setup, Shield, Unshield, the contracts, attestors, and deployment.
+
+| Robinhood Chain (4663) | Address |
+| --- | --- |
+| Market vault (V3, ownerless) | [`0x8888da0d17469eD2e4498Cc4415224E669Bc8888`](https://robinhoodchain.blockscout.com/address/0x8888da0d17469eD2e4498Cc4415224E669Bc8888) |
+| Source and full contract list | [arithmos-bridge](https://github.com/arithmos-labs/arithmos-bridge#robinhood-chain-4663) |
 
 ```mermaid
 sequenceDiagram
