@@ -165,6 +165,8 @@ ArithmLedger is a chain-agnostic bridge layer: assets on a **source chain** are 
 | Market vault (V3, ownerless) | [`0x8888da0d17469eD2e4498Cc4415224E669Bc8888`](https://robinhoodchain.blockscout.com/address/0x8888da0d17469eD2e4498Cc4415224E669Bc8888) |
 | Source and full contract list | [arithmos-bridge](https://github.com/arithmos-labs/arithmos-bridge#robinhood-chain-4663) |
 
+V3 is live. V1 (Robinhood Chain only) and V2 (the mainnet test release, which kept an owner and an emergency sweep) are retired; V3 has no owner, no pause and no upgrade. [Why each version was retired](https://github.com/arithmos-labs/arithmos-bridge#robinhood-chain-4663).
+
 ```mermaid
 sequenceDiagram
     autonumber
