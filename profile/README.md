@@ -39,7 +39,7 @@ How Ledger signing works today, in full: [Action authorization](https://github.c
 | Product | What it does | Link |
 | --- | --- | --- |
 | **Arithmos Network** | EVM Layer 1 (Chain ID `7777002`), Hyperledger Besu with QBFT, public RPC with no sign-up | [explorer.arithmos.fun](https://explorer.arithmos.fun) |
-| **ArithmLedger / Markets** | Bridge tokens from Robinhood Chain, Ethereum, Base and BNB Chain into an ML-DSA-87 Ledger on Arithmos. Anyone can activate one of 14 more chains | [markets.arithmos.fun](https://markets.arithmos.fun) |
+| **ArithmLedger / Markets** | Bridge tokens from Robinhood Chain, Ethereum, Base and BNB Chain into an ML-DSA-87 Ledger on Arithmos. Anyone can activate one of 15 more chains | [markets.arithmos.fun](https://markets.arithmos.fun) |
 
 ## Tools
 
@@ -64,7 +64,7 @@ Coming soon: ArithmYield, ArithmLiquidity, ArithmTrade and ArithmStrategies.
 | Base | QUADRA, VVV, ETH, USDC |
 | BNB Chain | ASTER, 4, BNB, USDT |
 
-Anyone can switch on one of 14 more chains, among them Arbitrum, Polygon, Avalanche, OP Mainnet, HyperEVM and Monad, by paying a small one-time fee from the Markets app. The vault deploys at the same address it has on every chain, and that chain's markets open for everyone.
+Anyone can switch on one of 15 more chains, among them Arbitrum, Polygon, Avalanche, OP Mainnet, HyperEVM, Monad and Ink, by paying a small one-time fee from the Markets app. The vault deploys at the same address it has on every chain, and that chain's markets open for everyone.
 
 ```mermaid
 flowchart LR
