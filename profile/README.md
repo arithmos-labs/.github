@@ -131,6 +131,27 @@ await window.ethereum.request({
 });
 ```
 
+### Arithmos Testnet and the testnet bridge
+
+| | |
+| --- | --- |
+| Chain ID | `7777001` |
+| Currency | Test ARITHM (`tARITHM`), free from [faucet.arithmos.fun](https://faucet.arithmos.fun) |
+| RPC | `https://testnet-rpc.arithmos.fun` |
+| Explorer | `https://testnet-explorer.arithmos.fun` |
+| Testnet bridge | [testnet-bridge.arithmos.fun](https://testnet-bridge.arithmos.fun): a testnet Ledger with no wallet needed. Claim tETH, tUSD and tARITHM, send them between Ledgers and bridge them to Ethereum's Hegotá devnet-0 (Chain ID `705632405`) and back. Every action is signed with an ML-DSA-87 key. |
+
+| Contract | Chain | Address |
+| --- | --- | --- |
+| Bridge | Arithmos Testnet | `0xa1b96770ff265Fc98D8ecee71C865aA73F60CA76` |
+| Bridge | Hegotá devnet-0 | `0xBa2F638d2614E3BC26253605E3C43994458cD33D` |
+| tUSD | Hegotá devnet-0 | `0xB23dc6C7b0c80870EB342505b6Aa92fe7b1082Ab` |
+| tARITHM (ERC-20) | Hegotá devnet-0 | `0xD0A2a57b8c7F30B90922aB5956bD013E7130c88B` |
+| tETH (ERC-20) | Arithmos Testnet | `0x2dE00BD78f1b9c3E8B501FafEAbF44FD86f2b716` |
+| tUSD (ERC-20) | Arithmos Testnet | `0x189745bA4a89496c6D17aC61033ce9c2fe4cF111` |
+
+Testnet coins have no value. Hegotá devnets are temporary, so the bridge is deployed again when devnet-0 shuts down.
+
 ---
 
 ## Arithmos AI
@@ -208,6 +229,8 @@ sequenceDiagram
 | Explorer | https://explorer.arithmos.fun |
 | Validator Workspace | https://validators.arithmos.fun |
 | RPC | https://rpc.arithmos.fun |
+| Testnet faucet | https://faucet.arithmos.fun |
+| Testnet bridge | https://testnet-bridge.arithmos.fun |
 | Changelog | https://github.com/arithmos-labs/changelog ([Atom feed](https://github.com/arithmos-labs/changelog/releases.atom)) |
 | X | https://x.com/arithmosfun |
 
