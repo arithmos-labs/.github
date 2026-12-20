@@ -18,9 +18,10 @@ AI-powered development tools, mathematical computation for DeFi, and post-quantu
   <a href="https://ai.arithmos.fun"><img src="https://img.shields.io/badge/AI-Aristotle--powered-0b1220?style=flat-square" alt="Aristotle-powered AI" /></a>
   <a href="https://developers.arithmos.fun"><img src="https://img.shields.io/badge/Bridge-Multi--chain-0b1220?style=flat-square" alt="Multi-chain bridge" /></a>
   <a href="https://x.com/arithmosfun"><img src="https://img.shields.io/badge/X-@arithmosfun-000000?style=flat-square&logo=x&logoColor=white" alt="X @arithmosfun" /></a>
+  <a href="https://t.me/arithmosfun"><img src="https://img.shields.io/badge/Telegram-arithmosfun-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram arithmosfun" /></a>
 </p>
 
-**[Launch app](https://app.arithmos.fun)** · [Website](https://arithmos.fun) · [AI](https://ai.arithmos.fun) · [Markets](https://markets.arithmos.fun) · [Docs](https://docs.arithmos.fun) · [Developers](https://developers.arithmos.fun) · [Explorer](https://explorer.arithmos.fun) · [Validators](https://validators.arithmos.fun) · [Changelog](https://github.com/arithmos-labs/changelog) · [X](https://x.com/arithmosfun)
+**[Launch app](https://app.arithmos.fun)** · [Website](https://arithmos.fun) · [AI](https://ai.arithmos.fun) · [Markets](https://markets.arithmos.fun) · [Docs](https://docs.arithmos.fun) · [Developers](https://developers.arithmos.fun) · [Explorer](https://explorer.arithmos.fun) · [Validators](https://validators.arithmos.fun) · [Changelog](https://github.com/arithmos-labs/changelog) · [X](https://x.com/arithmosfun) · [Telegram](https://t.me/arithmosfun)
 
 </div>
 
@@ -233,5 +234,6 @@ sequenceDiagram
 | Testnet bridge | https://testnet-bridge.arithmos.fun |
 | Changelog | https://github.com/arithmos-labs/changelog ([Atom feed](https://github.com/arithmos-labs/changelog/releases.atom)) |
 | X | https://x.com/arithmosfun |
+| Telegram | https://t.me/arithmosfun |
 
 <sub>Arithmos is independent. It is not affiliated with, endorsed by, or operated by Harmonic, Aristotle or Robinhood.</sub>
