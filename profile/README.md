@@ -51,7 +51,7 @@ How Ledger signing works today, in full: [Action authorization](https://github.c
 | Arithmos AI | Aristotle-powered proofs for math and code, with fixes opened as Draft PRs you approve | [ai.arithmos.fun](https://ai.arithmos.fun) |
 | Explorer | Blocks, transactions, addresses and market tokens | [explorer.arithmos.fun](https://explorer.arithmos.fun) |
 | Validator Workspace | Validator status, rewards and the operator guide | [validators.arithmos.fun](https://validators.arithmos.fun) |
-| Testnet bridge | No-wallet testnet Ledger bridged to Ethereum's Hegotá devnet-0 | [testnet-bridge.arithmos.fun](https://testnet-bridge.arithmos.fun) |
+| Testnet bridge | No-wallet, no-gas testnet Ledger with one address on Arithmos Testnet, Ethereum's Hegotá devnet-0 and BNB Smart Chain Testnet. Arithmos Testnet is the hub; on BNB Smart Chain every action is verified on-chain with ML-DSA-65. Source: [testnet/bridge](https://github.com/arithmos-labs/testnet/tree/main/bridge) | [testnet-bridge.arithmos.fun](https://testnet-bridge.arithmos.fun) |
 
 Coming soon: ArithmYield, ArithmLiquidity, ArithmTrade and ArithmStrategies.
 
