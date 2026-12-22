@@ -30,7 +30,9 @@ Arithmos is a post-quantum EVM chain, built in the order that protects users fir
 
 **Live now: your assets.** Every Ledger action is signed with ML-DSA-87 (NIST FIPS 204) on top of your wallet signature. The key is created in your browser, encrypted with your password, and never leaves your device. Assets you bridge in from any supported chain sit behind that key.
 
-**Next: the chain itself.** Arithmos runs standard Hyperledger Besu with QBFT consensus. Consensys, which maintains Besu, has [committed to making QBFT post-quantum ready](https://consensys.com/blog/our-post-quantum-commitment-to-enterprise-besu), with post-quantum accounts for QBFT planned for 2027. Arithmos follows that path.
+**Live on testnet: consensus.** [Arithmos Besu](https://github.com/arithmos-labs/besu), our fork of Hyperledger Besu, adds ML-DSA-65 (NIST FIPS 204) to QBFT: the proposer seals every block, validators co-sign it, and every consensus message is signed, next to ECDSA. [Arithmos Testnet](https://github.com/arithmos-labs/testnet) has required these seals since block 296,700, so a block without valid post-quantum signatures is rejected. On two validators with the seals on, it has [sustained 338.9 TPS for 10 minutes and peaked at 700 TPS](https://github.com/arithmos-labs/testnet/blob/main/loadtest/RESULTS.md), with every transfer included. How it works: [PQ-SEALS.md](https://github.com/arithmos-labs/besu/blob/pq-seals-v1/docs/arithmos/PQ-SEALS.md).
+
+**Next: mainnet consensus.** Mainnet runs Hyperledger Besu QBFT with ECDSA today and moves to the fork the same way, on the same chain and Chain ID. Balances, markets and positions stay where they are.
 
 How Ledger signing works today, in full: [Action authorization](https://github.com/arithmos-labs/arithmos-bridge/blob/main/docs/ARITHMOS-ACTION-AUTH.md).
 
